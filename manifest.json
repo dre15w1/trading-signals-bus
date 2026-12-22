@@ -1,25 +1,6 @@
 {
   "entries": [
     {
-      "envelope_id": "env_5b19327596fb4b4e9bd1",
-      "kind": "entry",
-      "path": "signals/2026/09/14/20260914T143705439Z-env_5b19327596fb4b4e9bd1.json",
-      "published_at": "2026-09-14T14:37:05.439+00:00",
-      "recipients": [
-        "dev_2c6ee49dba2bf49d18e4a2710da14e86",
-        "dev_4b5d7533b9e794f24a0b02f6fdc1457d",
-        "dev_57c9009f199377f479c5a040c8a7dba1",
-        "dev_5fd8a6c53b945a092b1506fc3949fceb",
-        "dev_6ac09a5f6d93fccb43bd70e370ec5b47",
-        "dev_9984db1de18e9fe9298b195516ed25e2",
-        "dev_f988f0619b60a0be302100b809240cbd",
-        "sub_andre_garcia",
-        "sub_keem_g",
-        "sub_marquita_atkinson",
-        "sub_mike_edwards"
-      ]
-    },
-    {
       "envelope_id": "env_26d92894503844eabe74",
       "kind": "entry",
       "path": "signals/2026/09/14/20260914T145830741Z-env_26d92894503844eabe74.json",
@@ -9969,8 +9950,28 @@
         "sub_mike_edwards"
       ],
       "wall_available": true
+    },
+    {
+      "envelope_id": "env_ae4fa9482fe647ffbe50",
+      "kind": "entry",
+      "path": "signals/2026/12/22/20261222T170701193Z-env_ae4fa9482fe647ffbe50.json",
+      "published_at": "2026-12-22T17:07:01.193+00:00",
+      "recipients": [
+        "dev_2c6ee49dba2bf49d18e4a2710da14e86",
+        "dev_4b5d7533b9e794f24a0b02f6fdc1457d",
+        "dev_57c9009f199377f479c5a040c8a7dba1",
+        "dev_5fd8a6c53b945a092b1506fc3949fceb",
+        "dev_6ac09a5f6d93fccb43bd70e370ec5b47",
+        "dev_9984db1de18e9fe9298b195516ed25e2",
+        "dev_f988f0619b60a0be302100b809240cbd",
+        "sub_andre_garcia",
+        "sub_keem_g",
+        "sub_marquita_atkinson",
+        "sub_mike_edwards"
+      ],
+      "wall_available": true
     }
   ],
-  "updated_at": "2026-12-22T16:42:59.968+00:00",
+  "updated_at": "2026-12-22T17:07:01.314+00:00",
   "v": 1
 }
